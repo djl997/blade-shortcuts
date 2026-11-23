@@ -8,9 +8,9 @@ class BladeShortcutsBladeDirectives
 {
 
     /**
-     * Boolean directive
-     * 
-     * @param  string  $value  boolean value (TRUE "1", "true", "on" and "yes", FALSE "0", "false", "off" and "no")
+     * Asset directive
+     *
+     * @param  string  $url  path passed to asset()
      */
     public function asset(string $url): string
     {
