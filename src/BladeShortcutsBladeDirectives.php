@@ -338,23 +338,11 @@ class BladeShortcutsBladeDirectives
      */
     public function simpleMoney($expression): string
     {
-        $money = 0;
-        $currency = '\'EUR\'';
-        $locale = 'config(\'app.locale\')';
-
         $arr = Parser::multipleArgs($expression);
 
-        if(count($arr) >= 1 && floatval($arr[0])) {
-            $money = $arr[0];
-
-            if(count($arr) >= 2) {
-                $currency = $arr[1];
-                
-                if(count($arr) === 3) {
-                    $locale = $arr[2];
-                }
-            } 
-        }
+        $money = $arr[0] !== '' ? $arr[0] : 0;
+        $currency = $arr[1] ?? "'EUR'";
+        $locale = $arr[2] ?? "config('app.locale')";
 
         return "<?php echo numfmt_format_currency(numfmt_create($locale, \NumberFormatter::CURRENCY), $money, $currency); ?>";
     }
