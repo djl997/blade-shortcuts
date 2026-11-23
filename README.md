@@ -34,15 +34,14 @@ After installation, all directives should be usable immediately. If something go
         - cascadeFromMinutes
         - cascadeFromHours
         - cascadeFromDays
-        - cascadeFromWeeks
         - cascadeFromMonths
 - [Filesizes](#filesize)
 - [Fluent Strings](#fluent-strings)
-- [Money](#money)
+- [Simple Money](#simple-money)
 - [Nl2br](#nl2br)
 - [Not empty](#not-empty-inverse-of-empty)
-- [Not isset](#not-isset-inverse-of-isset)
-- [Percentage](#percentage)
+- [Not set](#not-set-inverse-of-isset)
+- [Percentages](#percentages)
 
 ### App Name
 ```blade
@@ -185,7 +184,7 @@ will not execute.
 @simpleMoney() <!-- €0.00  -->
 @simpleMoney(.99) <!-- €0.99  -->
 @simpleMoney(112327.20) <!-- €112,327.20  -->
-@simpleMoney(112327.20, 'JPY') <!-- ¥112,327.20  -->
+@simpleMoney(112327.20, 'JPY') <!-- ¥112,327  -->
 @simpleMoney(112327.20, 'USD', 'es') <!-- 112.327,20 US$  -->
 ```
 
@@ -204,7 +203,7 @@ will not execute.
 <!-- Result -->
 Tailwind, Alpine, Laravel and Livewire
 ```
-Find all available methods in [Laravel Docs](https://laravel.com/docs/10.x/helpers#arrays-and-objects-method-list).
+Find all available methods in [Laravel Docs](https://laravel.com/docs/helpers#arrays-and-objects-method-list).
 
 #### Fluent strings
 ```blade
@@ -217,7 +216,7 @@ Find all available methods in [Laravel Docs](https://laravel.com/docs/10.x/helpe
 <!-- Result  -->
 laravel framework
 ```
-Find all available methods in [Laravel Docs](https://laravel.com/docs/10.x/helpers#fluent-strings-method-list).
+Find all available methods in [Laravel Docs](https://laravel.com/docs/helpers#fluent-strings-method-list).
 
 ## Publish config
 ```sh
