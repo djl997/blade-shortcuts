@@ -31,6 +31,7 @@ After installation, all directives should be usable immediately. If something go
         - dayOfMonth
         - dayOfYear
     - [cascades](#carbon-cascades)
+        - cascadeFromSeconds
         - cascadeFromMinutes
         - cascadeFromHours
         - cascadeFromDays
