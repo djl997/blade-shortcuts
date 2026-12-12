@@ -80,7 +80,7 @@ class BladeShortcutsBladeDirectives
         $arr = Parser::multipleArgs($expression);
 
         if (empty($expression))
-            $expression = 'null';
+            $expression = '0';
 
         if (count($arr) === 2) {
             switch ($arr[1]) {

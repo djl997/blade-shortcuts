@@ -20,6 +20,12 @@ class DateTest extends TestCase
         $this->assertSame(now()->format('F j, Y'), $this->blade->render($blade));
     }
 
+    public function testDateWithoutArgument()
+    {
+        $this->assertSame(now()->format('F j, Y'), $this->blade->render('@date()'));
+        $this->assertSame(now()->format('F j, Y'), $this->blade->render('@date'));
+    }
+
     public function testDateTime()
     {
         $blade = '@datetime';
