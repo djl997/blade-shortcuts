@@ -293,13 +293,13 @@ class BladeShortcutsBladeDirectives
 
     /**
      * 
-     * @param  string  $value  value to be converted to percentages. Note! If you are converting non-floats, values equal or less than 1 will be multiplied by 100
+     * @param  string  $value  value to be converted to percentages. Note! Values from -1 up to and including 1 will be multiplied by 100
      * 
      * @return string
      */
     public function percentage(string $value): string
     {
-        return "<?php echo (floatval($value) <= 1 ? floatval($value) * 100 : floatval($value)) . '%'; ?>";
+        return "<?php echo (abs(floatval($value)) <= 1 ? floatval($value) * 100 : floatval($value)) . '%'; ?>";
     }
 
     /**
