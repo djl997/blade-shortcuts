@@ -23,6 +23,9 @@
     "require-dev": {
         "orchestra/testbench": "^8.0|^9.0|^10.0|^11.0"
     },
+    "suggest": {
+        "ext-intl": "Required to use the @simpleMoney directive."
+    },
     "autoload": {
         "psr-4": {
             "Djl997\\BladeShortcuts\\": "src/"
